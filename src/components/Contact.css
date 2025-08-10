@@ -1,0 +1,220 @@
+.contact-section {
+  display: flex;
+  padding: 100px 60px;
+  background-color: #1e1e1e;
+  color: #fff;
+  gap: 60px;
+}
+
+.contact-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 18px;
+  padding-right: 20px;
+}
+
+.contact-left h2 {
+  color: #bca494;
+  font-size: 46px;
+  margin-bottom: 30px;
+}
+
+.contact-left h3 {
+  color: #fff;
+  margin-top: 20px;
+  margin-bottom: 8px;
+  font-size: 30px;
+}
+
+.contact-left p {
+  color: #ccc;
+  margin-bottom: 12px;
+  font-size: 22px;
+}
+
+.contact-left a {
+  color: #bca494;
+  text-decoration: underline;
+  font-size: 17px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 50px;
+  margin-top: 20px;
+}
+
+.social-icons a {
+  color: #bca494;
+  font-size: 24px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #fff;
+}
+
+.contact-right {
+  flex: 1;
+}
+
+.contact-right form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-right label {
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.contact-right input,
+.contact-right textarea {
+  padding: 10px;
+  width: 100%;
+  background-color: #fff;
+  border: none;
+  border-radius: 4px;
+  color: #000;
+  font-size: 14px;
+}
+
+.contact-right textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-row div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-right button {
+  margin-top: 20px;
+  width: 43%;
+  background-color: #bca494;
+  border: none;
+  padding: 10px 20px;
+  color: #000;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.contact-right button:hover {
+  background-color: #fff;
+}
+
+.site-footer {
+  background-color: #333333; /* light grey */
+  text-align: center;
+  padding: 12px 0;
+  font-size: 16px;
+  color: #ccc;
+  margin-top: 40px;
+}
+
+.success-alert {
+  position: relative;
+  background-color: #d4edda;
+  color: #155724;
+  padding: 12px 16px;
+  margin-top: 20px;
+  border-left: 6px solid #28a745;
+  border-radius: 5px;
+  font-weight: 500;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* ---------- Responsive Styles ---------- */
+@media (max-width: 768px) {
+  .contact-section {
+    flex-direction: column;
+    padding: 60px 30px;
+  }
+
+  .contact-left {
+    align-items: center;
+    text-align: center;
+  }
+
+  .contact-left h2 {
+    font-size: 36px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+  }
+
+  .contact-left h3 {
+    font-size: 24px;
+  }
+
+  .contact-left p {
+    font-size: 18px;
+  }
+
+  .social-icons {
+    gap: 25px;
+  }
+  
+  .form-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .contact-right input,
+  .contact-right textarea {
+    font-size: 13px;
+  }
+
+  .contact-right button {
+    align-self: center;
+  }
+
+  .site-footer {
+    font-size: 12px;
+  }
+  .success-alert {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-section {
+    padding: 50px 20px;
+  }
+
+  .contact-left h2 {
+    font-size: 28px;
+  }
+
+  .contact-left h3 {
+    font-size: 20px;
+  }
+
+  .contact-left p {
+    font-size: 16px;
+  }
+
+  .contact-left a {
+    font-size: 15px;
+  }
+
+  .social-icons a {
+    font-size: 20px;
+  }
+
+  .contact-right button {
+    font-size: 0.95rem;
+  }
+}
